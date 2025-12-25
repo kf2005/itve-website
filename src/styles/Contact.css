@@ -1,0 +1,194 @@
+/* buttons */
+.contact-form button,
+.campus-info button,
+.tour-btn {
+  display: inline-block;
+  padding: 0.9rem 1.2rem;
+  background-color: #B87D4B;
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-form button:hover,
+.campus-info button:hover,
+.tour-btn:hover {
+  background-color: #a36b3e;
+}
+
+/* page */
+.contact-page {
+  font-family: "Poppins", sans-serif;
+  padding: 3rem 5%;
+  background-color: #F8F5F0;
+}
+
+/* hero */
+.contact-hero {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.contact-hero h1 {
+  font-size: 3rem;
+  color: #1A2B3C;
+}
+
+.contact-hero p {
+  max-width: 700px;
+  margin: 1rem auto 0;
+  font-size: 1.2rem;
+  color: #2C3639;
+}
+
+/* main */
+.contact-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: stretch; /* FIX */
+}
+
+/* form */
+.contact-form {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  margin-top: 1rem;
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+}
+
+/* right side */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  height: 100%; /* FIX */
+}
+
+.general-inquiries {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+/* key contast*/
+.key-contacts {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* FIX */
+  gap: 1.2rem;
+}
+
+.key-contacts h2 {
+  grid-column: 1 / -1; /* FIX */
+  margin-bottom: 0.5rem;
+}
+
+.contact-card {
+  background: #F8F5F0;
+  padding: 1rem;
+  border-radius: 16px;
+}
+
+/* tour */
+.tour-section {
+  text-align: center;
+  padding: 2rem 0;
+}
+/* campus grid */
+.campus-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.campus-card {
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.campus-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.campus-info {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.campus-section h2 {
+  text-align: center;
+}
+
+.campus-subtitle {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+  color: #2C3639;
+}
+
+/* responsice */
+@media (max-width: 900px) {
+  .campus-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1024px) {
+  .contact-main {
+    grid-template-columns: 1fr;
+  }
+
+  .key-contacts {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-page {
+    padding: 2rem 3%;
+  }
+
+  .contact-hero h1 {
+    font-size: 2rem;
+  }
+
+  .contact-form button,
+  .tour-btn {
+    width: 100%;
+  }
+}
